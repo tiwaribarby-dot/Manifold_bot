@@ -1,0 +1,24 @@
+{
+  "MANIFOLD_API_KEY": "",
+  "OPENAI_API_KEY": "",
+  "BOT_USERNAME": "ContestMikhailBot",
+  "TRADING_MODE": "auto",
+
+  "TARGET_CREATOR": "MikhailTal",
+
+  "BASE_BET": 5,
+  "MAX_BET": 50,
+  "EMA_WINDOW": 8,
+
+  "LLM_WEIGHT": 0.0,
+  "LLM_CONFIDENCE_THRESHOLD": 0.6,
+
+  "EDGE_THRESHOLD": 0.05,
+  "RISK_SCALE": 1.0,
+
+  "SLEEP_BETWEEN_RUNS": 30,
+
+  "OPENAI_MODEL": "gpt-4o-mini",
+
+  "TRADE_LOG": "trades.csv"
+}
